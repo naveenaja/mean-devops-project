@@ -1,3 +1,3 @@
 module.exports = {
-  url: "mongodb://localhost:27017/dd_db"
+  url: 'mongodb://naveena:naveena@12345@mongo:27017/your_db_name?authSource=admin'
 };
